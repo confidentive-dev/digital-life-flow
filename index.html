@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Digital Life - Key Areas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>Senior Digital Life - Key Areas</h1>
+    <p class="subtitle">Click any bubble to learn more</p>
+
+    <div class="foundation-section">
+        <p class="foundation-label">Start Here</p>
+        <div class="bubble foundation foundations" data-category="foundations">
+            <div class="bubble-icon">📱</div>
+            <div class="bubble-title">Smartphone & Internet Basics</div>
+            <div class="bubble-subtitle">Your essential first steps</div>
+        </div>
+        <div class="foundation-arrow">↓</div>
+        <p class="foundation-hint">Then explore the topics below</p>
+    </div>
+
+    <div class="container">
+        <div class="bubble large health" data-category="health">
+            <div class="bubble-icon">🏥</div>
+            <div class="bubble-title">Health & Wellness</div>
+            <div class="bubble-subtitle">Telehealth, tracking, records</div>
+        </div>
+
+        <div class="bubble large safety" data-category="safety">
+            <div class="bubble-icon">🛡️</div>
+            <div class="bubble-title">Safety & Scams</div>
+            <div class="bubble-subtitle">Protection from fraud</div>
+        </div>
+
+        <div class="bubble large finance" data-category="finance">
+            <div class="bubble-icon">💰</div>
+            <div class="bubble-title">Finance & Banking</div>
+            <div class="bubble-subtitle">Secure transactions</div>
+        </div>
+
+        <div class="bubble medium communication" data-category="communication">
+            <div class="bubble-icon">💬</div>
+            <div class="bubble-title">Communication</div>
+            <div class="bubble-subtitle">Email, calls, social</div>
+        </div>
+
+        <div class="bubble medium entertainment" data-category="entertainment">
+            <div class="bubble-icon">🎬</div>
+            <div class="bubble-title">Entertainment</div>
+            <div class="bubble-subtitle">Streaming, games, news</div>
+        </div>
+
+        <div class="bubble medium organization" data-category="organization">
+            <div class="bubble-icon">📁</div>
+            <div class="bubble-title">Organization</div>
+            <div class="bubble-subtitle">Files, photos, memories</div>
+        </div>
+
+        <div class="bubble small learning" data-category="learning">
+            <div class="bubble-icon">📚</div>
+            <div class="bubble-title">Learning</div>
+            <div class="bubble-subtitle">New skills, hobbies</div>
+        </div>
+
+        <div class="bubble small accessibility" data-category="accessibility">
+            <div class="bubble-icon">♿</div>
+            <div class="bubble-title">Accessibility</div>
+            <div class="bubble-subtitle">Adaptive tech</div>
+        </div>
+
+        <div class="bubble small privacy" data-category="privacy">
+            <div class="bubble-icon">🔒</div>
+            <div class="bubble-title">Privacy</div>
+            <div class="bubble-subtitle">Data protection</div>
+        </div>
+    </div>
+
+    <div class="info-panel" id="infoPanel">
+        <h2 id="panelTitle"></h2>
+        <div id="panelContent" class="flowchart"></div>
+        <button class="close-btn" onclick="closePanel()">Close</button>
+    </div>
+
+    <div class="tutorial-overlay" id="tutorialOverlay">
+        <div class="tutorial-modal">
+            <button class="tutorial-close" onclick="closeTutorial()" aria-label="Close tutorial">&times;</button>
+            <div class="tutorial-header">
+                <h3 id="tutorialTitle"></h3>
+                <div class="tutorial-category" id="tutorialCategory"></div>
+            </div>
+            <div class="tutorial-body" id="tutorialBody"></div>
+        </div>
+    </div>
+
+    <script src="js/categories.js"></script>
+    <script src="js/tutorials.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
